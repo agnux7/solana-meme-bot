@@ -1,0 +1,17 @@
+{
+  "name": "solana-meme-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot for Solana meme token analysis and alerts",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.98.4",
+    "axios": "^1.7.2",
+    "dotenv": "^16.4.5",
+    "telegraf": "^4.16.3",
+    "ws": "^8.17.0"
+  }
+}
